@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Конвертер мощности л.с ↔ кВт</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js"></script>
+</head>
+<body>
+    <div id="header">
+		Лабораторная работа №3<br/>
+		Выполнил Артём Коржевин 25ВП1<br/>
+		Вариант №12<br/>
+		Конвертер мощности л.с ↔ кH (сконвертированные 
+		значения должны добавляться в таблицу на 
+		странице после выполнения конвертации).
+	</div>
+    
+    <!-- Блок ввода данных -->
+    <div id="input">
+        <h2>Ввод данных</h2>
+        
+        <div class="input-group">
+            <label for="valueInput">Значение:</label>
+            <input 
+                type="number" 
+                id="valueInput" 
+                placeholder="Введите число" 
+                step="0.01"
+            >
+        </div>
+        
+        <div class="input-group">
+            <label for="modeSelect">Режим конвертации:</label>
+            <select id="modeSelect">
+                <option value="hp-to-kw">л.с → кВт</option>
+                <option value="kw-to-hp">кВт → л.с</option>
+            </select>
+        </div>
+        
+        <button id="convertBtn" class="btn">Добавить результат</button>
+    </div>
+
+    <!-- Блок предварительного вывода данных -->
+    <div id="preview">
+        <h2>Предпросмотр</h2>
+        <div id="previewContent" class="preview-content">
+            Введите значение для предпросмотра
+        </div>
+    </div>
+
+    <!-- Блок результатов -->
+    <div id="results">
+        <h2>Результаты конвертации</h2>
+        <div id="tableContainer" class="table-container">
+            <table id="resultsTable">
+                <thead>
+                    <tr>
+                        <th>№</th>
+                        <th>Исходное значение</th>
+                        <th>Режим</th>
+                        <th>Результат</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody">
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>
